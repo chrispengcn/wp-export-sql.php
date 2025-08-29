@@ -1,0 +1,19 @@
+.wrap {
+    margin: 20px;
+}
+
+h1 {
+    font-size: 24px;
+}
+
+button.button-primary {
+    padding: 10px 20px;
+    background-color: #0073aa;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button.button-primary:hover {
+    background-color: #006799;
+}
